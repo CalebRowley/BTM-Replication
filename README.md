@@ -1,4 +1,4 @@
-# BTM-Repeat
+# BTM-Replication
 
 A small-scale replication of **Branch-Train-Merge** ([Li et al., 2022](https://arxiv.org/abs/2208.03306)): train separate expert language models (ELMs) on separate domains with no communication between them, then combine them by output ensembling or parameter averaging.
 
